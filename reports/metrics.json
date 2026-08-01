@@ -1,0 +1,36 @@
+{
+  "business": {
+    "campaign_cost": 5519.5,
+    "contact_rate": 0.144240317775571,
+    "customers_contacted": 581,
+    "customers_scored": 4028,
+    "expected_incremental_profit": 5336.494701574735,
+    "expected_recovered_revenue": 31017.12771878496,
+    "expected_roi": 0.9668438629540239
+  },
+  "test": {
+    "brier_score": 0.16154306004947866,
+    "confusion_matrix": [
+      [
+        301,
+        3678
+      ],
+      [
+        6,
+        8068
+      ]
+    ],
+    "f1": 0.8141271442986882,
+    "lift_at_10pct": 1.3937904811669501,
+    "pr_auc": 0.8785258870214485,
+    "precision": 0.6868721266814235,
+    "prevalence": 0.6698747199867253,
+    "recall": 0.9992568739162745,
+    "retrospective_annual_value_profit_scenario": 269871.8719190692,
+    "roc_auc": 0.8097612166624344,
+    "threshold": 0.05,
+    "value_baseline_mae": 538.8737124367377,
+    "value_mae": 378.4106887965485,
+    "value_mae_improvement": 0.2977748217009697
+  }
+}

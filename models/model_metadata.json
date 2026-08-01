@@ -1,0 +1,89 @@
+{
+  "business_policy": {
+    "campaign_cost": 5519.5,
+    "contact_rate": 0.144240317775571,
+    "customers_contacted": 581,
+    "customers_scored": 4028,
+    "expected_incremental_profit": 5336.494701574735,
+    "expected_recovered_revenue": 31017.12771878496,
+    "expected_roi": 0.9668438629540239
+  },
+  "decision_threshold": 0.05,
+  "feature_count": 35,
+  "features": [
+    "frequency_orders",
+    "monetary_value",
+    "total_items",
+    "product_diversity",
+    "category_diversity",
+    "weekend_purchase_ratio",
+    "discount_behavior",
+    "country",
+    "recency_days",
+    "tenure_days",
+    "average_order_value",
+    "unique_skus",
+    "customer_age_days",
+    "inactivity_days",
+    "previous_churn_flag",
+    "historical_clv",
+    "mean_purchase_interval_days",
+    "std_purchase_interval_days",
+    "orders_30d",
+    "spend_30d",
+    "orders_60d",
+    "spend_60d",
+    "orders_90d",
+    "spend_90d",
+    "orders_180d",
+    "spend_180d",
+    "purchase_velocity_30d",
+    "purchase_trend",
+    "spend_trend",
+    "growth_rate",
+    "seasonality_month_sin",
+    "seasonality_month_cos",
+    "decay_weighted_spend",
+    "decay_weighted_frequency",
+    "behavioral_volatility"
+  ],
+  "latest_snapshot": "2011-09-01T00:00:00",
+  "selected_model": "catboost",
+  "target": "churn_60d",
+  "test_metrics": {
+    "brier_score": 0.16154306004947866,
+    "confusion_matrix": [
+      [
+        301,
+        3678
+      ],
+      [
+        6,
+        8068
+      ]
+    ],
+    "f1": 0.8141271442986882,
+    "lift_at_10pct": 1.3937904811669501,
+    "pr_auc": 0.8785258870214485,
+    "precision": 0.6868721266814235,
+    "prevalence": 0.6698747199867253,
+    "recall": 0.9992568739162745,
+    "retrospective_annual_value_profit_scenario": 269871.8719190692,
+    "roc_auc": 0.8097612166624344,
+    "threshold": 0.05,
+    "value_baseline_mae": 538.8737124367377,
+    "value_mae": 378.4106887965485,
+    "value_mae_improvement": 0.2977748217009697
+  },
+  "training_rows": 38202,
+  "tuning": {
+    "best_average_precision": 0.8300658768734572,
+    "best_params": {
+      "classifier__C": 0.007692649574879146,
+      "classifier__class_weight": "balanced"
+    },
+    "cross_validation": "expanding snapshot-date folds",
+    "iterations": 8,
+    "method": "RandomizedSearchCV"
+  }
+}

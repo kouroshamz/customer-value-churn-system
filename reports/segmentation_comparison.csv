@@ -1,0 +1,4 @@
+method,clusters,silhouette,interpretation
+KMeans,5,0.21142327206700579,Compact behavior groups; scalable for recurring scoring.
+Hierarchical,5,0.1841999975835029,Nested structure; useful for exploratory taxonomy.
+Rule-based RFM,6,,Transparent personas; easiest to operationalise with marketers.

@@ -1,0 +1,7 @@
+persona,customers,recency_days,frequency_orders,monetary_value,tenure_days,average_order_value,product_diversity,churn_60d,future_value_90d
+Champions,983,31.11,10.83,5986.16,508.08,485.84,131.32,0.27,1891.94
+At-risk VIPs,102,238.89,5.7,2959.83,493.83,562.68,77.84,0.65,453.51
+High-value sleepers,475,271.93,2.02,1210.18,435.14,811.18,47.33,0.74,270.01
+Loyal regulars,1436,115.14,2.82,900.08,397.24,323.98,44.81,0.65,273.4
+Promising newcomers,150,49.96,1.47,667.06,453.06,436.84,28.96,0.72,296.15
+Hibernating,882,290.02,1.06,250.01,390.2,239.99,19.55,0.88,82.46

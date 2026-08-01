@@ -1,0 +1,11 @@
+{
+  "customers": 5878,
+  "date_end": "2011-12-09T12:50:00",
+  "date_start": "2009-12-01T07:45:00",
+  "invoices": 36969,
+  "median_customer_revenue": 887.3900000000001,
+  "median_orders_per_customer": 3.0,
+  "median_purchase_interval_days": 24.743055555555557,
+  "total_revenue": 17685460.637999997,
+  "transactions": 793609
+}

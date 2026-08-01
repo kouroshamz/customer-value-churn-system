@@ -1,0 +1,36 @@
+feature,dtype,description,available_at_score_time
+frequency_orders,int64,Distinct invoices in the observation window.,True
+monetary_value,float64,Revenue in the observation window.,True
+total_items,int64,Engineered customer behavior feature.,True
+product_diversity,int64,Distinct product stock codes.,True
+category_diversity,int64,Distinct description-prefix category proxies.,True
+weekend_purchase_ratio,float64,Share of purchase lines recorded on weekends.,True
+discount_behavior,float64,Mean relative discount versus the SKU median price.,True
+country,string,Most common customer country before the snapshot.,True
+recency_days,float64,Days since the most recent purchase at the snapshot.,True
+tenure_days,float64,Days between first purchase and snapshot.,True
+average_order_value,float64,Observation-window revenue per invoice.,True
+unique_skus,int64,Distinct product stock codes (explicit business alias).,True
+customer_age_days,float64,Customer tenure at snapshot (business alias).,True
+inactivity_days,float64,Days since latest purchase (business alias).,True
+previous_churn_flag,int64,Whether inactivity already exceeds the configured threshold.,True
+historical_clv,float64,Annualised historical revenue run rate.,True
+mean_purchase_interval_days,float64,Mean days between distinct purchase dates.,True
+std_purchase_interval_days,float64,Volatility of days between purchases.,True
+orders_30d,int64,Distinct invoices in the trailing 30d.,True
+spend_30d,float64,Revenue in the trailing 30d.,True
+orders_60d,int64,Distinct invoices in the trailing 60d.,True
+spend_60d,float64,Revenue in the trailing 60d.,True
+orders_90d,int64,Distinct invoices in the trailing 90d.,True
+spend_90d,float64,Revenue in the trailing 90d.,True
+orders_180d,int64,Distinct invoices in the trailing 180d.,True
+spend_180d,float64,Revenue in the trailing 180d.,True
+purchase_velocity_30d,int64,Invoices per 30 days in the latest 30-day window.,True
+purchase_trend,float64,Recent 30-day order count versus the prior 30 days.,True
+spend_trend,float64,Recent 30-day spend versus the prior 30 days.,True
+growth_rate,float64,Recent 90-day spend growth versus preceding 90 days.,True
+seasonality_month_sin,float64,Cyclic month of latest purchase (sine).,True
+seasonality_month_cos,float64,Cyclic month of latest purchase (cosine).,True
+decay_weighted_spend,float64,Spend exponentially weighted toward recent activity.,True
+decay_weighted_frequency,float64,Invoice activity exponentially weighted toward recency.,True
+behavioral_volatility,float64,Coefficient of variation of monthly spend.,True

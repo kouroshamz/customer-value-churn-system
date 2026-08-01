@@ -1,0 +1,11 @@
+{
+  "cancellation_rows": 22890,
+  "duplicate_rows": 12133,
+  "input_rows": 1067371,
+  "invalid_value_rows": 25628,
+  "max_date": "2011-12-09 12:50:00",
+  "min_date": "2009-12-01 07:45:00",
+  "missing_customer_rows": 242870,
+  "output_customer_count": 5878,
+  "output_purchase_rows": 793609
+}

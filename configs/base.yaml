@@ -1,0 +1,66 @@
+project:
+  random_seed: 42
+  log_level: INFO
+
+data:
+  raw_path: data/raw/online_retail_II.xlsx
+  processed_transactions_path: data/processed/transactions.parquet
+  feature_path: data/processed/customer_snapshots.parquet
+  dataset_url: https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip
+
+prediction:
+  observation_days: 365
+  purchase_horizon_days: 60
+  value_horizon_days: 90
+  minimum_history_days: 90
+  train_cutoffs:
+    - "2010-06-01"
+    - "2010-08-01"
+    - "2010-10-01"
+    - "2010-12-01"
+    - "2011-02-01"
+    - "2011-04-01"
+  validation_cutoffs:
+    - "2011-05-01"
+    - "2011-06-01"
+  test_cutoffs:
+    - "2011-07-01"
+    - "2011-08-01"
+    - "2011-09-01"
+
+features:
+  rolling_windows: [30, 60, 90, 180]
+  decay_half_life_days: 60
+  inactivity_days: 90
+
+modeling:
+  target: churn_60d
+  tune_model: logistic_regression
+  random_search_iterations: 8
+  max_training_rows: 100000
+  calibration_bins: 10
+  threshold_objective: profit
+  models:
+    - dummy
+    - logistic_regression
+    - random_forest
+    - xgboost
+    - lightgbm
+    - catboost
+
+business:
+  contact_cost: 1.50
+  offer_cost: 8.00
+  save_rate: 0.12
+  margin_rate: 0.35
+  max_contact_rate: 0.20
+  value_cap_quantile: 0.99
+
+paths:
+  model_path: models/churn_model.joblib
+  metadata_path: models/model_metadata.json
+  metrics_path: reports/metrics.json
+  comparison_path: reports/model_comparison.csv
+  scores_path: reports/customer_scores.csv
+  segments_path: reports/segment_profiles.csv
+  figures_dir: figures

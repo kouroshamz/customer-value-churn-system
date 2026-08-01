@@ -1,0 +1,36 @@
+{
+  "alpha": 0.05,
+  "analysis": "Two-proportion z-test plus covariate-adjusted logistic regression; report risk difference and 95% CI.",
+  "baseline_purchase_rate": 0.3100165037450806,
+  "biases_and_threats": [
+    "Cross-device identity contamination",
+    "Concurrent marketing campaigns",
+    "Offer spillover between customers",
+    "Seasonality during the 60-day outcome window",
+    "Non-compliance with assigned outreach",
+    "Repeated testing before the fixed horizon closes"
+  ],
+  "control": "Business-as-usual communication; no campaign-specific offer.",
+  "expected_duration_weeks": 9,
+  "guardrails": [
+    "unsubscribe rate",
+    "gross-margin dilution",
+    "customer complaints"
+  ],
+  "hypothesis": "Targeted retention outreach increases 60-day repeat purchase without destroying margin.",
+  "minimum_detectable_effect_absolute": 0.04,
+  "population": "Customers selected by the locked risk \u00d7 value policy at scoring time.",
+  "power": 0.8,
+  "primary_metric": "60-day repeat-purchase rate (intention-to-treat).",
+  "randomisation": "1:1 customer-level randomisation, stratified by persona and risk decile.",
+  "sample_size_per_arm": 2169,
+  "secondary_metrics": [
+    "90-day contribution margin per eligible customer",
+    "90-day revenue",
+    "unsubscribe rate",
+    "discount cost"
+  ],
+  "success_criteria": "Primary metric improves at two-sided p<0.05 and incremental contribution margin is positive.",
+  "total_sample_size": 4338,
+  "treatment": "Policy-assigned outreach and offer."
+}
